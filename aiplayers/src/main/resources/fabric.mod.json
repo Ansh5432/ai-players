@@ -1,0 +1,29 @@
+{
+	"schemaVersion": 1,
+	"id": "aiplayers",
+	"version": "${version}",
+	"name": "AI Players",
+	"description": "Server-side AI-controlled player bots with an in-game control GUI. Bots follow, wander, guard, fight hostile mobs, eat and can be driven manually.",
+	"authors": [
+		"Vexu"
+	],
+	"license": "MIT",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"dev.aiplayers.AiPlayersMod"
+		],
+		"client": [
+			"dev.aiplayers.client.AiPlayersClient"
+		]
+	},
+	"mixins": [
+		"aiplayers.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

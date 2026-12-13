@@ -1,0 +1,18 @@
+{
+	"required": true,
+	"package": "dev.aiplayers.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"mixins": [
+		"ConnectionAccessor",
+		"EntityMixin",
+		"PlayerListMixin",
+		"PlayerMixin",
+		"ServerPlayerMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}
