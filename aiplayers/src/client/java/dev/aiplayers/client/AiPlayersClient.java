@@ -39,8 +39,8 @@ public final class AiPlayersClient implements ClientModInitializer {
 		}
 
 		while (openKey.consumeClick()) {
-			if (client.screen == null) {
-				client.setScreen(new BotControlScreen());
+			if (client.gui.screen() == null) {
+				client.setScreenAndShow(new BotControlScreen());
 			}
 		}
 
@@ -48,7 +48,7 @@ public final class AiPlayersClient implements ClientModInitializer {
 			sendSelectedBotToCrosshair(client);
 		}
 
-		if (client.screen instanceof BotControlScreen screen) {
+		if (client.gui.screen() instanceof BotControlScreen screen) {
 			screen.clientTick();
 		}
 	}
